@@ -63,8 +63,8 @@ button, a, summary {
   min-height: 5.5rem;
   justify-content: space-between;
   gap: 1rem;
-  border-bottom: 1px solid #e1e5eb;
 }
+header.bar { border-bottom: 1px solid #e1e5eb }
 .brand { width: clamp(11rem, 20vw, 14rem) }
 nav { gap: clamp(1.5rem, 3vw, 2.5rem) }
 nav > * { font-size: .9575rem; line-height: 2.75rem; color: var(--ink); text-decoration: none }
@@ -156,6 +156,15 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 }
 .endorsement figcaption { margin-top: 1.25rem; color: var(--text) }
 .endorsement strong { display: block; font-size: 1.125rem; color: var(--ink) }
+
+footer.bar {
+  border-top: 1px solid #e1e5eb;
+  flex-wrap: wrap;
+  padding-block: .5rem;
+  color: var(--text);
+  font-size: .875rem;
+}
+footer a { line-height: 2.75rem }
 
 html:has(dialog[open]) { overflow: hidden }
 dialog {
