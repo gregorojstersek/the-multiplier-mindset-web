@@ -231,9 +231,9 @@ dialog::backdrop { background: #0c193c70 }
   text-decoration: none;
 }
 .close:hover { color: var(--blue) }
-#contents { width: min(40rem, 92%) }
-#contents .panel { padding-top: 0 }
-#contents header {
+dialog.wide { width: min(40rem, 92%) }
+.wide .panel { padding-top: 0 }
+.panel header {
   position: sticky;
   top: 0;
   display: flex;
@@ -242,8 +242,14 @@ dialog::backdrop { background: #0c193c70 }
   padding-block: 1rem .75rem;
   background: white;
 }
-#contents h2 { margin: 0 }
-#contents .close { position: static; margin-right: -.65rem }
+.panel header h2 { margin: 0 }
+.panel header .close { position: static; margin-right: -.65rem }
+#author p { text-wrap: pretty }
+#author p + p { margin-top: 1rem }
+#author strong { color: var(--ink) }
+.profiles { display: flex; gap: .5rem; margin: 1rem 0 -.625rem -.625rem }
+.profiles a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem }
+.profiles a:hover { opacity: .75 }
 #contents h3 { margin: 1.25rem 0 0; font-size: 1.125rem; line-height: 1.4; letter-spacing: -.02em }
 ol { padding-left: 1.5rem; margin: 0 }
 li { padding-left: .3rem; margin-block: .45rem; text-wrap: pretty }
