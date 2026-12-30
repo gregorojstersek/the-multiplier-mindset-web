@@ -20,7 +20,7 @@ To deploy, serve this directory as a static site. Open Graph and X use `assets/s
 - Portraits for the endorsements come from [Peter Bell at Gather.dev](https://www.gather.dev/), [John Crickett at Coding Challenges](https://codingchallenges.substack.com/about), [Petar Ivanov on DEV](https://dev.to/petarivanovv9), and [Raphaël Hoogvliets at DataTalks.Club](https://datatalks.club/people/raphaelhoogvliets.html).
 - Links and the primary action use Engineering Leadership cobalt blue (#0B4BAF).
 - The chapter overview uses the opening title, part headings, and chapter titles supplied by the author.
-- Montserrat and Inter are bundled with their SIL Open Font Licenses.
+- Montserrat, Inter, and [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) are bundled with their SIL Open Font Licenses. The closing sentence of the introduction uses Barlow Condensed in narrow columns.
 - The Pinterest, Adobe, and Microsoft logos come from [SVG Logos via Iconify](https://github.com/iconify/icon-sets/blob/master/json/logos.json). The color Amazon logo comes from [VectorLogoZone](https://www.vectorlogo.zone/logos/amazon/index.html).
 - The Amazon, Apple, O’Reilly, and Target marks come from Simple Icons v13, with colors and spacing adapted to the page. All marks belong to their respective owners.
 - The buying options use the site icons from [Barnes & Noble](https://www.barnesandnoble.com/) and [eBooks.com](https://www.ebooks.com/) (via Google’s favicon service), along with the [Bookshop.org app icon](https://apps.apple.com/us/app/id6465290096).
