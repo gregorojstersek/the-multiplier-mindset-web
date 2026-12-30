@@ -167,7 +167,6 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .more-reviews summary::-webkit-details-marker { display: none }
 .more-reviews:not([open]) summary span:last-child,
 .more-reviews[open] summary span:first-child { display: none }
-.review-grid figure:last-child:nth-child(odd) { grid-column: 1 / -1 }
 .endorsements figure, .endorsements blockquote { margin: 0 }
 .endorsements blockquote p + p { margin-top: .75em }
 .endorsements blockquote {
@@ -183,6 +182,8 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
   color: var(--text);
 }
 .endorsements .portrait { margin-top: .35rem }
+.portrait[src$="/anton-antonov.webp"] { object-view-box: inset(1% 20% 33% 14%) }
+.portrait[src$="/aniruddh-chaturvedi.webp"] { object-view-box: inset(13% 20% 29% 22%) }
 .endorsements strong { display: block; font-size: 1.125rem; color: var(--ink) }
 @media (min-width: 52rem) {
   .endorsements, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }

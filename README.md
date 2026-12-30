@@ -26,17 +26,14 @@ To deploy, serve this directory as a static site. The social preview uses the co
 
 ## Portrait sources for the additional reviews
 
+Gregor supplied the portraits of Yangshun Tay, Anton Antonov, Arpit Bhayani, Omar Halabieh, and Aniruddh Chaturvedi.
+
 - [Anemari Fiser](https://leaddev.com/community/anemari-fiser)
 - [Umang Vanjara](https://www.changesmith.me/slidesmith)
-- [Arpit Bhayani](https://arpitbhayani.me/about-arpit-bhayani/)
 - [Saurabh Ahuja](https://platformengineering.com/meet-our-authors/?letter=A)
-- [Omar Halabieh](https://www.omarhalabieh.com/about/)
 - [Daniel Moka](https://craftbettersoftware.com/about)
 - [Raul Junco](https://systemdesignclassroom.substack.com/about)
-- [Anton Antonov](https://www.cockroachlabs.com/customers/sumup/)
 - [Cate Huston](https://leaddev.com/community/cate-huston)
-- [Aniruddh Chaturvedi](https://github.com/aniruddhc1)
-- [Yangshun Tay](https://github.com/yangshun)
 - [Dr. Milan Milanović](https://milan.milanovic.org/bio/)
 - [Hemant Pandey](https://thehustlingengineer.com/)
 
