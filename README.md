@@ -17,6 +17,7 @@ To deploy, serve this directory as a static site. The social preview uses the co
 ## Assets
 
 - The cover, author photo, and Engineering Leadership logos come from Gregor’s book and brand materials.
+- Portraits for the endorsements come from [Peter Bell at Gather.dev](https://www.gather.dev/), [John Crickett at Coding Challenges](https://codingchallenges.substack.com/about), [Petar Ivanov on DEV](https://dev.to/petarivanovv9), and [Raphaël Hoogvliets at DataTalks.Club](https://datatalks.club/people/raphaelhoogvliets.html).
 - Links and the primary action use Engineering Leadership cobalt blue (#0B4BAF).
 - The chapter overview uses the opening title, part headings, and chapter titles supplied by the author.
 - Montserrat and Inter are bundled with their SIL Open Font Licenses.
