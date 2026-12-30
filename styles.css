@@ -48,7 +48,7 @@ button, a, summary {
 .skip:focus { top: .5rem }
 .wrap { width: min(65rem, 88%); margin-inline: auto }
 
-.bar, nav, .byline, .retailer, .options a, .options span {
+.bar, nav, .byline, .byline button, .retailer, .options a, .options span {
   display: flex;
   align-items: center;
 }
@@ -76,6 +76,13 @@ nav > :hover { text-decoration: underline }
 }
 h1, h2 { font-family: var(--display); font-weight: 735; line-height: 1.04; letter-spacing: -.052em }
 h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
+.subtitle {
+  margin-top: 1.2rem;
+  font-size: clamp(1.25rem, 2.09vw, 1.55rem);
+  line-height: 1.36;
+  letter-spacing: -.027em;
+  text-wrap: balance;
+}
 .introduction {
   margin-top: 1.25rem;
   font-size: clamp(1rem, 1.35vw, 1.1rem);
@@ -86,7 +93,8 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 }
 .introduction p + p { margin-top: .75rem }
 .introduction p:last-child { font-weight: 600 }
-.byline { gap: .75rem; min-height: 2.8rem; margin-top: 1.25rem }
+.byline { gap: .6rem; margin-top: 1.25rem }
+.byline button { gap: .65rem; min-height: 2.8rem }
 .byline img { border-radius: 50% }
 .description {
   margin-top: .75rem;
@@ -177,14 +185,19 @@ details:not([open]) summary span:last-child, details[open] summary span:first-ch
   .intro { padding-top: 1.75rem; column-gap: 7% }
   h1 { font-size: clamp(3.35rem, 5.2vw, 4rem) }
   .introduction { font-size: 1rem }
-  .introduction, .byline, .stores { margin-top: 1rem }
+  .subtitle, .introduction, .byline, .stores { margin-top: .85rem }
+}
+@media (min-width: 62rem) and (max-height: 46rem) {
+  .intro { padding-top: 1.25rem }
+  .introduction p + p, .description, .other { margin-top: .5rem }
+  h1 { font-size: 3.5rem }
 }
 @media (max-width: 62rem) {
   .wrap { width: 91% }
   .intro { column-gap: 7%; padding-block: 3.25rem }
   .stores { gap: .65rem; margin-top: 1.55rem }
   .retailer { padding-inline: .5rem; font-size: .9375rem; gap: .4rem; min-height: 3.1rem }
-  .byline, .introduction { margin-top: 1rem }
+  .byline, .introduction, .subtitle { margin-top: 1rem }
 }
 @media (max-width: 45rem) {
   .bar { min-height: 4.75rem }
@@ -192,6 +205,7 @@ details:not([open]) summary span:last-child, details[open] summary span:first-ch
   nav { gap: 1.15rem }
   nav > * { font-size: .9rem }
   .intro { column-gap: 6% }
+  .subtitle { font-size: 1.16rem }
   .byline img { width: 2.25rem }
   .description { line-height: 1.5 }
 }
@@ -203,7 +217,8 @@ details:not([open]) summary span:last-child, details[open] summary span:first-ch
   .cover { width: min(46%, 19svh, 12rem) }
   .copy { width: 100%; text-align: center }
   h1 { font-size: clamp(2rem, 10.7vw, 3.3rem); margin: 0 }
-  .byline { margin: .85rem auto 0 }
+  .subtitle { margin-top: .85rem; font-size: 1.15rem }
+  .byline { justify-content: center; margin-top: .85rem }
   .description { margin-top: .85rem; text-wrap: balance }
   .stores { margin-top: 1.35rem }
   .options a { gap: .8rem }
