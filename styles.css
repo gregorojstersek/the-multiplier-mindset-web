@@ -153,6 +153,11 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
   text-wrap: pretty;
 }
 .more-reviews { grid-column: 1 / -1; scroll-margin-top: 1.5rem }
+.more-reviews[open] {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2rem;
+}
 .more-reviews summary {
   display: flex;
   justify-content: center;
@@ -162,7 +167,6 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .more-reviews summary::-webkit-details-marker { display: none }
 .more-reviews:not([open]) summary span:last-child,
 .more-reviews[open] summary span:first-child { display: none }
-.review-grid { margin-top: 2rem }
 .review-grid figure:last-child:nth-child(odd) { grid-column: 1 / -1 }
 .endorsements figure, .endorsements blockquote { margin: 0 }
 .endorsements blockquote p + p { margin-top: .75em }
