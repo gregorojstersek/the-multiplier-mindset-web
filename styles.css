@@ -272,12 +272,12 @@ li::marker { color: var(--text) }
 .options > :is(:hover, :focus-within) span { text-decoration-color: var(--blue) }
 .options > a:last-child { margin-top: .65rem }
 .options > a:last-child span { grid-column: 2 / -1; text-wrap: balance }
-.apple-books { position: relative }
-.apple-books a { color: inherit; font-weight: inherit; padding-block: .5rem; scroll-margin-top: 5rem }
-.apple-books a:is(:hover, :focus-visible) { color: var(--blue) }
+.format-links { position: relative }
+.format-links a { color: inherit; font-weight: inherit; padding-block: .5rem; scroll-margin-top: 5rem }
+.format-links a:is(:hover, :focus-visible) { color: var(--blue) }
 /* The store name and row open the e-book. Keep the audiobook link above that hit area. */
-.apple-books a:first-child::before { content: ""; position: absolute; inset: 0 }
-.apple-books a:last-child { position: relative }
+.format-links a:first-child::before { content: ""; position: absolute; inset: 0 }
+.format-links a:last-child { position: relative }
 
 @media (min-width: 62rem) and (max-height: 50rem) {
   .bar { min-height: 4.5rem }
@@ -335,8 +335,8 @@ li::marker { color: var(--text) }
   .action { font-size: 1rem }
 }
 @media (max-width: 26rem) {
-  .apple-books { grid-template-columns: 1.25rem 1fr }
-  .apple-books small { grid-column: 2; text-align: left }
+  .format-links { grid-template-columns: 1.25rem 1fr }
+  .format-links small { grid-column: 2; text-align: left }
 }
 @media (max-width: 23rem) {
   .options > * { grid-template-columns: 1.25rem 1fr }
