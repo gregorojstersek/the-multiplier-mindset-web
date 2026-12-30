@@ -95,7 +95,6 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
   font-size: clamp(1rem, 1.35vw, 1.1rem);
   line-height: 1.5;
   letter-spacing: -.01em;
-  text-align: left;
   text-wrap: pretty;
 }
 .introduction p + p { margin-top: 1.125rem }
@@ -311,6 +310,8 @@ li::marker { color: var(--text) }
   .subtitle { font-size: 1.16rem }
   .portrait { width: 2.25rem }
   .description { line-height: 1.5 }
+  .stores { grid-template-columns: 1fr }
+  .action { font-size: 1rem }
 }
 @media (max-width: 39rem) {
   .wrap { width: 89% }
@@ -318,11 +319,13 @@ li::marker { color: var(--text) }
   nav { gap: clamp(.85rem, 5vw, 1.65rem) }
   .intro { display: flex; flex-direction: column; padding: 1.55rem 0 .45rem; gap: 1.6rem }
   .cover { width: min(46%, 19svh, 12rem) }
-  .copy { width: 100%; text-align: center }
+  .copy, .other { width: 100% }
+  h1, .subtitle, .other { text-align: center }
   h1 { font-size: clamp(2rem, 10.7vw, 3.3rem); margin: 0 }
   .subtitle { font-size: 1.15rem }
-  .byline { justify-content: center }
   .description { text-wrap: balance }
+  .companies { white-space: normal }
+  .company-logos { display: flex; margin: .5rem 0 0 }
   .endorsements { margin-block: 1rem 2.5rem }
 }
 @media (max-width: 32rem) {
@@ -330,10 +333,6 @@ li::marker { color: var(--text) }
   #author, #stores { max-height: 92dvh }
   #author .panel, #stores .panel { padding-inline: 1rem }
   #author p { line-height: 1.5 }
-}
-@media (max-width: 25.99rem), (min-width: 39.01rem) and (max-width: 45rem) {
-  .stores { grid-template-columns: 1fr }
-  .action { font-size: 1rem }
 }
 @media (max-width: 26rem) {
   .format-links { grid-template-columns: 1.25rem 1fr }
