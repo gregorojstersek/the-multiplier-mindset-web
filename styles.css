@@ -41,7 +41,7 @@ button {
   font: inherit;
   text-align: inherit;
 }
-button, a {
+button, a, summary {
   color: var(--blue);
   cursor: pointer;
   font-weight: 550;
@@ -49,7 +49,7 @@ button, a {
   text-decoration: underline;
   text-decoration-color: #a4bbdc;
 }
-:is(a, button):hover { text-decoration-color: currentColor }
+:is(a, button, summary):hover { text-decoration-color: currentColor }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
 .skip { position: absolute; top: -5rem; left: 1rem; padding: .6rem; background: white }
 .skip:focus { top: .5rem }
@@ -143,14 +143,29 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .primary:hover { background: #073c8d; border-color: transparent }
 .other { min-height: 2.75rem; font-size: .95rem; margin-top: .55rem }
 
-.endorsements {
-  grid-column: 1 / -1;
+.endorsements, .review-grid {
   display: grid;
   gap: clamp(2.5rem, 4vw, 3rem);
+}
+.endorsements {
+  grid-column: 1 / -1;
   margin: clamp(2.75rem, 5vw, 4rem) 0 3rem;
   text-wrap: pretty;
 }
+.more-reviews { grid-column: 1 / -1; scroll-margin-top: 1.5rem }
+.more-reviews summary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.more-reviews summary::-webkit-details-marker { display: none }
+.more-reviews:not([open]) summary span:last-child,
+.more-reviews[open] summary span:first-child { display: none }
+.review-grid { margin-top: 2rem }
+.review-grid figure:last-child:nth-child(odd) { grid-column: 1 / -1 }
 .endorsements figure, .endorsements blockquote { margin: 0 }
+.endorsements blockquote p + p { margin-top: .75em }
 .endorsements blockquote {
   font-size: clamp(1.25rem, 2vw, 1.375rem);
   font-style: italic;
@@ -166,8 +181,8 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .endorsements .portrait { margin-top: .35rem }
 .endorsements strong { display: block; font-size: 1.125rem; color: var(--ink) }
 @media (min-width: 52rem) {
-  .endorsements { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-  .endorsements figure {
+  .endorsements, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .endorsements > figure {
     display: grid;
     grid-row: span 2;
     grid-template-rows: subgrid;

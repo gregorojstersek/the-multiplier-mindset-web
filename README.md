@@ -10,9 +10,9 @@ To deploy, serve this directory as a static site. The social preview uses the co
 
 ## Editing
 
-- `index.html` contains the book description, chapter overview, author bio, and retailer links.
+- `index.html` contains the book description, chapter overview, author bio, retailer links, and endorsements. Place additional reviews inside the existing `details` element to keep them behind “Show more”.
 - `styles.css` sets the colors, typography, and responsive layouts.
-- `main.js` opens and closes the chapter, author, and store panels.
+- `main.js` manages the chapter, author, and store panels and brings newly expanded reviews into view.
 
 ## Assets
 
@@ -23,6 +23,22 @@ To deploy, serve this directory as a static site. The social preview uses the co
 - Montserrat and Inter are bundled with their SIL Open Font Licenses.
 - The Pinterest, Adobe, and Microsoft logos come from [SVG Logos via Iconify](https://github.com/iconify/icon-sets/blob/master/json/logos.json). The color Amazon logo comes from [VectorLogoZone](https://www.vectorlogo.zone/logos/amazon/index.html).
 - Retailer marks for Amazon, Apple, and O’Reilly come from Simple Icons v13, with colors and spacing adapted to the page. All marks belong to their respective owners.
+
+## Portrait sources for the additional reviews
+
+- [Anemari Fiser](https://leaddev.com/community/anemari-fiser)
+- [Umang Vanjara](https://www.changesmith.me/slidesmith)
+- [Arpit Bhayani](https://arpitbhayani.me/about-arpit-bhayani/)
+- [Saurabh Ahuja](https://platformengineering.com/meet-our-authors/?letter=A)
+- [Omar Halabieh](https://www.omarhalabieh.com/about/)
+- [Daniel Moka](https://craftbettersoftware.com/about)
+- [Raul Junco](https://systemdesignclassroom.substack.com/about)
+- [Anton Antonov](https://www.cockroachlabs.com/customers/sumup/)
+- [Cate Huston](https://leaddev.com/community/cate-huston)
+- [Aniruddh Chaturvedi](https://github.com/aniruddhc1)
+- [Yangshun Tay](https://github.com/yangshun)
+- [Dr. Milan Milanović](https://milan.milanovic.org/bio/)
+- [Hemant Pandey](https://thehustlingengineer.com/)
 
 ## Editorial references
 
