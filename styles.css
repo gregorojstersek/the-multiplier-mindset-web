@@ -184,7 +184,7 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .endorsements .portrait { margin-top: .35rem }
 .portrait[src$="/anton-antonov.webp"] { object-view-box: inset(1% 20% 33% 14%) }
 .portrait[src$="/aniruddh-chaturvedi.webp"] { object-view-box: inset(13% 20% 29% 22%) }
-.endorsements strong { display: block; font-size: 1.125rem; color: var(--ink) }
+.endorsements figcaption a { display: block; width: fit-content; font-size: 1.125rem; font-weight: 700 }
 @media (min-width: 52rem) {
   .endorsements, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .endorsements > figure {
