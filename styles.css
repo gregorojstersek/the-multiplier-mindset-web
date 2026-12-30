@@ -143,19 +143,21 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .primary:hover { background: #073c8d; border-color: transparent }
 .other { min-height: 2.75rem; font-size: .95rem; margin-top: .55rem }
 
-.endorsement {
+.endorsements {
   grid-column: 1 / -1;
+  display: grid;
+  gap: clamp(2.5rem, 4vw, 3rem);
   margin: clamp(2.75rem, 5vw, 4rem) 0 3rem;
   text-wrap: pretty;
 }
-.endorsement blockquote {
-  margin: 0;
+.endorsements figure, .endorsements blockquote { margin: 0 }
+.endorsements blockquote {
   font-size: clamp(1.25rem, 2vw, 1.375rem);
   font-style: italic;
   letter-spacing: -.012em;
 }
-.endorsement figcaption { margin-top: 1.25rem; color: var(--text) }
-.endorsement strong { display: block; font-size: 1.125rem; color: var(--ink) }
+.endorsements figcaption { margin-top: 1.25rem; color: var(--text) }
+.endorsements strong { display: block; font-size: 1.125rem; color: var(--ink) }
 
 footer.bar {
   border-top: 1px solid #e1e5eb;
@@ -269,7 +271,7 @@ li::marker { color: var(--text) }
   .subtitle { font-size: 1.15rem }
   .byline { justify-content: center }
   .description { text-wrap: balance }
-  .endorsement { margin-block: 1rem 2.5rem }
+  .endorsements { margin-block: 1rem 2.5rem }
   .options a { gap: .8rem }
   .options a:not(:last-child) span { flex-shrink: 0 }
   .close { top: .65rem; right: .65rem }
