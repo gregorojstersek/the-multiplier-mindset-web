@@ -6,7 +6,7 @@ Book website for Gregor Ojstersek.
 
 Open `index.html` in your browser to preview the page. The site uses plain HTML, CSS, and JavaScript. No installation or build step is needed. Keep the `assets` folder next to `index.html`.
 
-To deploy, serve this directory as a static site. The social preview uses the cover in the public GitHub repository.
+To deploy, serve this directory as a static site. Open Graph and X use `assets/social-preview.jpg` (1200 × 630). Keep the full book inside the center square for compact previews. If the domain changes, update the absolute image URLs in `index.html`.
 
 ## Editing
 
