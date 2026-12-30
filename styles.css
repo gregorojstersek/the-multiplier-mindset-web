@@ -152,13 +152,14 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
   margin: clamp(2.75rem, 5vw, 4rem) 0 3rem;
   text-wrap: pretty;
 }
-.more-reviews { grid-column: 1 / -1; scroll-margin-top: 1.5rem }
+.more-reviews { grid-column: 1 / -1 }
 .more-reviews[open] {
   display: flex;
   flex-direction: column-reverse;
   gap: 2rem;
 }
 .more-reviews summary {
+  overflow-anchor: none;
   display: flex;
   justify-content: center;
   align-items: center;

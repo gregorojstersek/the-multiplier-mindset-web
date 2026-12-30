@@ -12,7 +12,7 @@ To deploy, serve this directory as a static site. The social preview uses the co
 
 - `index.html` contains the book description, chapter overview, author bio, retailer links, and endorsements. Place additional reviews inside the existing `details` element to keep them behind “Show more”.
 - `styles.css` sets the colors, typography, and responsive layouts.
-- `main.js` manages the chapter, author, and store panels and brings newly expanded reviews into view.
+- `main.js` manages the chapter, author, and store panels.
 
 ## Assets
 
