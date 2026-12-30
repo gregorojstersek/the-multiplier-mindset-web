@@ -22,7 +22,8 @@ To deploy, serve this directory as a static site. The social preview uses the co
 - The chapter overview uses the opening title, part headings, and chapter titles supplied by the author.
 - Montserrat and Inter are bundled with their SIL Open Font Licenses.
 - The Pinterest, Adobe, and Microsoft logos come from [SVG Logos via Iconify](https://github.com/iconify/icon-sets/blob/master/json/logos.json). The color Amazon logo comes from [VectorLogoZone](https://www.vectorlogo.zone/logos/amazon/index.html).
-- The Amazon, Apple, and O’Reilly marks come from Simple Icons v13, with colors and spacing adapted to the page. All marks belong to their respective owners.
+- The Amazon, Apple, O’Reilly, and Target marks come from Simple Icons v13, with colors and spacing adapted to the page. All marks belong to their respective owners.
+- The buying options use the site icons from [Kindle](https://read.amazon.com/), [Barnes & Noble](https://www.barnesandnoble.com/), and [eBooks.com](https://www.ebooks.com/) (via Google’s favicon service), along with the [Bookshop.org app icon](https://apps.apple.com/us/app/id6465290096).
 
 ## Portrait sources for the additional reviews
 
