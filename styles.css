@@ -23,6 +23,7 @@
   --blue: #0b4baf;
   --ink: #101725;
   --text: #374254;
+  --portrait-size: 40px;
   --display: Montserrat, Inter, sans-serif;
 }
 * { box-sizing: border-box }
@@ -101,7 +102,7 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
 .introduction p:last-child { font-weight: 600 }
 .byline { gap: .6rem; margin-top: 1.625rem }
 .byline button { gap: .65rem; min-height: 2.8rem }
-.portrait { aspect-ratio: 1; object-fit: cover; border-radius: 50%; flex-shrink: 0 }
+.portrait { width: var(--portrait-size); aspect-ratio: 1; object-fit: cover; border-radius: 50%; flex-shrink: 0 }
 .description {
   margin-top: 1.125rem;
   font-size: 1rem;
@@ -175,13 +176,12 @@ h1 { font-size: clamp(2.65rem, 6.15vw, 4.65rem); margin-left: -.04em }
   letter-spacing: -.012em;
 }
 .endorsements figcaption {
-  display: flex;
-  align-items: flex-start;
-  gap: .65rem;
+  position: relative;
+  padding-inline-start: calc(var(--portrait-size) + .65rem);
   margin-top: 1.25rem;
   color: var(--text);
 }
-.endorsements .portrait { margin-top: .35rem }
+.endorsements .portrait { position: absolute; inset-inline-start: 0; top: .35rem }
 .portrait[src$="/anton-antonov.webp"] { object-view-box: inset(1% 20% 33% 14%) }
 .portrait[src$="/aniruddh-chaturvedi.webp"] { object-view-box: inset(13% 20% 29% 22%) }
 .endorsements figcaption a { display: block; width: fit-content; font-size: 1.125rem; font-weight: 700 }
@@ -308,7 +308,7 @@ li::marker { color: var(--text) }
   nav > * { font-size: .9rem }
   .intro { column-gap: 6% }
   .subtitle { font-size: 1.16rem }
-  .portrait { width: 2.25rem }
+  :root { --portrait-size: 2.25rem }
   .description { line-height: 1.5 }
   .stores { grid-template-columns: 1fr }
   .action { font-size: 1rem }
